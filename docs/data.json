@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-29T17:44:14+00:00",
+  "generatedAt": "2026-11-29T18:44:42+00:00",
   "currentStreak": 1,
   "longestStreak": 98,
   "activeDays": 155,
-  "messages": 733107,
-  "sessions": 9438,
-  "toolCalls": 253015,
+  "messages": 728491,
+  "sessions": 9437,
+  "toolCalls": 251366,
   "tokens": 50242684105,
   "accounts": {
     "personal": {
@@ -21,10 +21,10 @@
       "currentStreak": 1,
       "longestStreak": 98,
       "activeDays": 101,
-      "messages": 597919,
-      "sessions": 6619,
+      "messages": 593303,
+      "sessions": 6618,
       "tokens": 44322535756,
-      "updatedAt": "2026-11-29T17:44:06+00:00"
+      "updatedAt": "2026-11-29T18:44:33+00:00"
     }
   },
   "models": {
@@ -1162,33 +1162,33 @@
       }
     },
     "2026-10-20": {
-      "messages": 10360,
-      "sessions": 180,
-      "toolCalls": 4221,
+      "messages": 9514,
+      "sessions": 179,
+      "toolCalls": 3872,
       "tokens": 20347855,
       "byAccount": {
         "personal": 1427,
-        "work": 8933
+        "work": 8087
       }
     },
     "2026-10-21": {
-      "messages": 20192,
-      "sessions": 75,
-      "toolCalls": 7375,
+      "messages": 19735,
+      "sessions": 74,
+      "toolCalls": 7226,
       "tokens": 27325680,
       "byAccount": {
         "personal": 772,
-        "work": 19420
+        "work": 18963
       }
     },
     "2026-10-22": {
-      "messages": 10114,
-      "sessions": 3,
-      "toolCalls": 3698,
+      "messages": 9116,
+      "sessions": 2,
+      "toolCalls": 3326,
       "tokens": 38679,
       "byAccount": {
         "personal": 2,
-        "work": 10112
+        "work": 9114
       }
     },
     "2026-10-23": {
@@ -1242,30 +1242,30 @@
       }
     },
     "2026-10-28": {
-      "messages": 966,
-      "sessions": 2,
-      "toolCalls": 333,
+      "messages": 631,
+      "sessions": 1,
+      "toolCalls": 222,
       "tokens": 0,
       "byAccount": {
-        "work": 966
+        "work": 631
       }
     },
     "2026-10-29": {
-      "messages": 2595,
-      "sessions": 2,
-      "toolCalls": 906,
+      "messages": 1438,
+      "sessions": 1,
+      "toolCalls": 517,
       "tokens": 0,
       "byAccount": {
-        "work": 2595
+        "work": 1438
       }
     },
     "2026-10-30": {
-      "messages": 10714,
-      "sessions": 10,
-      "toolCalls": 3929,
+      "messages": 9524,
+      "sessions": 7,
+      "toolCalls": 3528,
       "tokens": 0,
       "byAccount": {
-        "work": 10714
+        "work": 9524
       }
     },
     "2026-10-31": {
@@ -1512,12 +1512,12 @@
       }
     },
     "2026-11-29": {
-      "messages": 1166,
-      "sessions": 9,
-      "toolCalls": 397,
+      "messages": 1533,
+      "sessions": 16,
+      "toolCalls": 519,
       "tokens": 0,
       "byAccount": {
-        "work": 1166
+        "work": 1533
       }
     }
   }
