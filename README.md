@@ -7,20 +7,20 @@ Combined Claude Code usage across two Claude accounts: one streak and one set of
 <!-- stats:start -->
 | | Combined |
 |---|---|
-| 🔥 Current streak | **1 days** |
+| 🔥 Current streak | **2 days** |
 | 🏆 Longest streak | 98 days |
-| Active days | 155 |
-| Messages | 729,436 |
-| Sessions | 9,439 |
-| Tool calls | 251,693 |
+| Active days | 156 |
+| Messages | 729,526 |
+| Sessions | 9,440 |
+| Tool calls | 251,720 |
 | Tokens | 50.2B |
 
 | Account | Current streak | Longest | Active days | Messages | Sessions | Tokens | Last sync |
 |---|---|---|---|---|---|---|---|
 | personal | 0 | 39 | 111 | 135,188 | 2,819 | 5.9B | 2026-10-27 |
-| work | 1 | 98 | 101 | 594,248 | 6,620 | 44.3B | 2026-11-30 |
+| work | 2 | 98 | 102 | 594,338 | 6,621 | 44.3B | 2026-11-30 |
 
-_Updated 2026-11-30 11:51 UTC_
+_Updated 2026-11-30 13:51 UTC_
 <!-- stats:end -->
 
 ## How it works
