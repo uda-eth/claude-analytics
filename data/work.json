@@ -587,14 +587,14 @@
       "toolCalls": 1530
     },
     "2026-11-02": {
-      "messages": 13076,
-      "sessions": 10,
-      "toolCalls": 4296
+      "messages": 10756,
+      "sessions": 7,
+      "toolCalls": 3543
     },
     "2026-11-03": {
-      "messages": 23112,
-      "sessions": 9,
-      "toolCalls": 7958
+      "messages": 22943,
+      "sessions": 8,
+      "toolCalls": 7911
     },
     "2026-11-04": {
       "messages": 38097,
@@ -732,9 +732,9 @@
       "toolCalls": 3799
     },
     "2026-12-03": {
-      "messages": 33,
-      "sessions": 1,
-      "toolCalls": 9
+      "messages": 388,
+      "sessions": 3,
+      "toolCalls": 131
     }
   },
   "models": {
@@ -821,5 +821,5 @@
     "timestamp": "2026-09-30T18:26:00.153Z"
   },
   "account": "work",
-  "updatedAt": "2026-12-03T14:29:52+00:00"
+  "updatedAt": "2026-12-03T15:30:18+00:00"
 }
