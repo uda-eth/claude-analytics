@@ -20,7 +20,7 @@ Combined Claude Code usage across two Claude accounts: one streak and one set of
 | personal | 0 | 39 | 111 | 135,188 | 2,819 | 5.9B | 2026-10-27 |
 | work | 5 | 98 | 105 | 606,319 | 6,750 | 44.3B | 2026-12-03 |
 
-_Updated 2026-12-03 22:33 UTC_
+_Updated 2026-12-03 23:34 UTC_
 <!-- stats:end -->
 
 ## How it works
