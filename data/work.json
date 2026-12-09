@@ -572,14 +572,14 @@
       "toolCalls": 517
     },
     "2026-10-30": {
-      "messages": 8827,
-      "sessions": 3,
-      "toolCalls": 3282
+      "messages": 1175,
+      "sessions": 1,
+      "toolCalls": 428
     },
     "2026-10-31": {
-      "messages": 9876,
-      "sessions": 2,
-      "toolCalls": 3572
+      "messages": 398,
+      "sessions": 1,
+      "toolCalls": 133
     },
     "2026-11-01": {
       "messages": 3783,
@@ -587,29 +587,29 @@
       "toolCalls": 1530
     },
     "2026-11-02": {
-      "messages": 10756,
-      "sessions": 7,
-      "toolCalls": 3543
+      "messages": 2328,
+      "sessions": 3,
+      "toolCalls": 761
     },
     "2026-11-03": {
-      "messages": 22787,
-      "sessions": 6,
-      "toolCalls": 7857
+      "messages": 2151,
+      "sessions": 2,
+      "toolCalls": 642
     },
     "2026-11-04": {
-      "messages": 32121,
-      "sessions": 10,
-      "toolCalls": 10976
+      "messages": 8771,
+      "sessions": 6,
+      "toolCalls": 2710
     },
     "2026-11-05": {
-      "messages": 18630,
-      "sessions": 11,
-      "toolCalls": 6492
+      "messages": 9394,
+      "sessions": 6,
+      "toolCalls": 3291
     },
     "2026-11-06": {
-      "messages": 3991,
-      "sessions": 7,
-      "toolCalls": 1272
+      "messages": 3661,
+      "sessions": 6,
+      "toolCalls": 1170
     },
     "2026-11-07": {
       "messages": 169,
@@ -622,9 +622,9 @@
       "toolCalls": 64
     },
     "2026-11-09": {
-      "messages": 10500,
-      "sessions": 23,
-      "toolCalls": 3477
+      "messages": 9696,
+      "sessions": 16,
+      "toolCalls": 3174
     },
     "2026-11-10": {
       "messages": 1745,
@@ -752,9 +752,9 @@
       "toolCalls": 442
     },
     "2026-12-09": {
-      "messages": 1519,
-      "sessions": 8,
-      "toolCalls": 459
+      "messages": 1705,
+      "sessions": 10,
+      "toolCalls": 523
     }
   },
   "models": {
@@ -841,5 +841,5 @@
     "timestamp": "2026-09-30T18:26:00.153Z"
   },
   "account": "work",
-  "updatedAt": "2026-12-09T21:13:40+00:00"
+  "updatedAt": "2026-12-09T22:14:01+00:00"
 }
