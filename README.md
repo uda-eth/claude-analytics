@@ -18,9 +18,9 @@ Combined Claude Code usage across two Claude accounts: one streak and one set of
 | Account | Current streak | Longest | Active days | Messages | Sessions | Tokens | Last sync |
 |---|---|---|---|---|---|---|---|
 | personal | 0 | 39 | 111 | 135,188 | 2,819 | 5.9B | 2026-10-27 |
-| work | 4 | 98 | 110 | 507,064 | 6,695 | 44.3B | 2026-12-10 |
+| work | 4 | 98 | 110 | 507,064 | 6,695 | 44.3B | 2026-12-11 |
 
-_Updated 2026-12-10 23:51 UTC_
+_Updated 2026-12-11 00:59 UTC_
 <!-- stats:end -->
 
 ## How it works
