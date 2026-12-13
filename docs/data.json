@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T16:46:01+00:00",
-  "currentStreak": 5,
+  "generatedAt": "2026-12-13T00:13:26+00:00",
+  "currentStreak": 0,
   "longestStreak": 98,
   "activeDays": 165,
   "messages": 639016,
@@ -18,7 +18,7 @@
       "updatedAt": "2026-10-27T11:17:20+00:00"
     },
     "work": {
-      "currentStreak": 5,
+      "currentStreak": 0,
       "longestStreak": 98,
       "activeDays": 111,
       "messages": 503828,
