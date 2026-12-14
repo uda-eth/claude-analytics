@@ -587,9 +587,9 @@
       "toolCalls": 1530
     },
     "2026-11-02": {
-      "messages": 2328,
-      "sessions": 3,
-      "toolCalls": 761
+      "messages": 394,
+      "sessions": 2,
+      "toolCalls": 144
     },
     "2026-11-03": {
       "messages": 1338,
@@ -597,14 +597,14 @@
       "toolCalls": 432
     },
     "2026-11-04": {
-      "messages": 5795,
-      "sessions": 5,
-      "toolCalls": 1792
+      "messages": 636,
+      "sessions": 1,
+      "toolCalls": 209
     },
     "2026-11-05": {
-      "messages": 2280,
-      "sessions": 5,
-      "toolCalls": 716
+      "messages": 231,
+      "sessions": 1,
+      "toolCalls": 80
     },
     "2026-11-06": {
       "messages": 1016,
@@ -622,14 +622,14 @@
       "toolCalls": 57
     },
     "2026-11-09": {
-      "messages": 2164,
-      "sessions": 5,
-      "toolCalls": 684
+      "messages": 46,
+      "sessions": 1,
+      "toolCalls": 12
     },
     "2026-11-10": {
-      "messages": 338,
-      "sessions": 3,
-      "toolCalls": 106
+      "messages": 251,
+      "sessions": 1,
+      "toolCalls": 78
     },
     "2026-11-11": {
       "messages": 1104,
@@ -767,9 +767,9 @@
       "toolCalls": 563
     },
     "2026-12-14": {
-      "messages": 3612,
-      "sessions": 23,
-      "toolCalls": 1287
+      "messages": 3780,
+      "sessions": 25,
+      "toolCalls": 1342
     }
   },
   "models": {
@@ -856,5 +856,5 @@
     "timestamp": "2026-09-30T18:26:00.153Z"
   },
   "account": "work",
-  "updatedAt": "2026-12-14T22:21:38+00:00"
+  "updatedAt": "2026-12-14T23:43:44+00:00"
 }
