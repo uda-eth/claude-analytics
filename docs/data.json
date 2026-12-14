@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T14:05:41+00:00",
-  "currentStreak": 0,
+  "generatedAt": "2026-12-14T15:29:13+00:00",
+  "currentStreak": 1,
   "longestStreak": 98,
-  "activeDays": 165,
-  "messages": 639016,
-  "sessions": 9512,
-  "toolCalls": 220205,
+  "activeDays": 166,
+  "messages": 634189,
+  "sessions": 9501,
+  "toolCalls": 218694,
   "tokens": 50242684105,
   "accounts": {
     "personal": {
@@ -18,13 +18,13 @@
       "updatedAt": "2026-10-27T11:17:20+00:00"
     },
     "work": {
-      "currentStreak": 0,
+      "currentStreak": 1,
       "longestStreak": 98,
-      "activeDays": 111,
-      "messages": 503828,
-      "sessions": 6693,
+      "activeDays": 112,
+      "messages": 499001,
+      "sessions": 6682,
       "tokens": 44322535756,
-      "updatedAt": "2026-12-14T14:05:29+00:00"
+      "updatedAt": "2026-12-14T15:29:01+00:00"
     }
   },
   "models": {
@@ -1368,30 +1368,30 @@
       }
     },
     "2026-11-11": {
-      "messages": 3430,
-      "sessions": 8,
-      "toolCalls": 1091,
+      "messages": 1104,
+      "sessions": 4,
+      "toolCalls": 370,
       "tokens": 0,
       "byAccount": {
-        "work": 3430
+        "work": 1104
       }
     },
     "2026-11-12": {
-      "messages": 6443,
-      "sessions": 11,
-      "toolCalls": 2129,
+      "messages": 4145,
+      "sessions": 3,
+      "toolCalls": 1397,
       "tokens": 0,
       "byAccount": {
-        "work": 6443
+        "work": 4145
       }
     },
     "2026-11-13": {
-      "messages": 2176,
-      "sessions": 4,
-      "toolCalls": 683,
+      "messages": 1793,
+      "sessions": 2,
+      "toolCalls": 563,
       "tokens": 0,
       "byAccount": {
-        "work": 2176
+        "work": 1793
       }
     },
     "2026-11-14": {
@@ -1608,6 +1608,15 @@
       "tokens": 0,
       "byAccount": {
         "work": 1597
+      }
+    },
+    "2026-12-14": {
+      "messages": 180,
+      "sessions": 3,
+      "toolCalls": 62,
+      "tokens": 0,
+      "byAccount": {
+        "work": 180
       }
     }
   }
