@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T00:16:39+00:00",
+  "generatedAt": "2026-12-21T01:16:36+00:00",
   "currentStreak": 7,
   "longestStreak": 98,
   "activeDays": 172,
-  "messages": 631075,
+  "messages": 631116,
   "sessions": 8103,
-  "toolCalls": 219206,
+  "toolCalls": 219216,
   "tokens": 50242684105,
   "accounts": {
     "personal": {
@@ -21,10 +21,10 @@
       "currentStreak": 7,
       "longestStreak": 98,
       "activeDays": 118,
-      "messages": 495887,
+      "messages": 495928,
       "sessions": 5284,
       "tokens": 44322535756,
-      "updatedAt": "2026-12-21T00:16:18+00:00"
+      "updatedAt": "2026-12-21T01:16:25+00:00"
     }
   },
   "models": {
@@ -1665,12 +1665,12 @@
       }
     },
     "2026-12-20": {
-      "messages": 4857,
+      "messages": 4898,
       "sessions": 1,
-      "toolCalls": 1693,
+      "toolCalls": 1703,
       "tokens": 0,
       "byAccount": {
-        "work": 4857
+        "work": 4898
       }
     }
   }
