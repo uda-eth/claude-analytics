@@ -812,9 +812,9 @@
       "toolCalls": 227
     },
     "2026-12-23": {
-      "messages": 112,
-      "sessions": 1,
-      "toolCalls": 42
+      "messages": 374,
+      "sessions": 5,
+      "toolCalls": 122
     }
   },
   "models": {
@@ -901,5 +901,5 @@
     "timestamp": "2026-09-30T18:26:00.153Z"
   },
   "account": "work",
-  "updatedAt": "2026-12-24T01:11:12+00:00"
+  "updatedAt": "2026-12-24T02:11:18+00:00"
 }
