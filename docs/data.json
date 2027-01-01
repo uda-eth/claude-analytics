@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T17:47:56+00:00",
-  "currentStreak": 6,
+  "generatedAt": "2027-01-01T18:48:06+00:00",
+  "currentStreak": 7,
   "longestStreak": 98,
-  "activeDays": 182,
-  "messages": 690535,
-  "sessions": 8076,
-  "toolCalls": 241059,
+  "activeDays": 183,
+  "messages": 684268,
+  "sessions": 7969,
+  "toolCalls": 239027,
   "tokens": 50242684105,
   "accounts": {
     "personal": {
@@ -18,13 +18,13 @@
       "updatedAt": "2026-10-27T11:17:20+00:00"
     },
     "work": {
-      "currentStreak": 6,
+      "currentStreak": 7,
       "longestStreak": 98,
-      "activeDays": 128,
-      "messages": 555347,
-      "sessions": 5257,
+      "activeDays": 129,
+      "messages": 549080,
+      "sessions": 5150,
       "tokens": 44322535756,
-      "updatedAt": "2027-01-01T17:47:48+00:00"
+      "updatedAt": "2027-01-01T18:47:58+00:00"
     }
   },
   "models": {
@@ -1521,30 +1521,30 @@
       }
     },
     "2026-11-30": {
-      "messages": 1069,
-      "sessions": 10,
-      "toolCalls": 359,
+      "messages": 246,
+      "sessions": 1,
+      "toolCalls": 84,
       "tokens": 0,
       "byAccount": {
-        "work": 1069
+        "work": 246
       }
     },
     "2026-12-01": {
-      "messages": 4385,
-      "sessions": 95,
-      "toolCalls": 1399,
+      "messages": 9,
+      "sessions": 1,
+      "toolCalls": 2,
       "tokens": 0,
       "byAccount": {
-        "work": 4385
+        "work": 9
       }
     },
     "2026-12-02": {
-      "messages": 10531,
-      "sessions": 51,
-      "toolCalls": 3799,
+      "messages": 9314,
+      "sessions": 45,
+      "toolCalls": 3389,
       "tokens": 0,
       "byAccount": {
-        "work": 10531
+        "work": 9314
       }
     },
     "2026-12-03": {
@@ -1761,6 +1761,15 @@
       "tokens": 0,
       "byAccount": {
         "work": 382
+      }
+    },
+    "2027-01-01": {
+      "messages": 149,
+      "sessions": 2,
+      "toolCalls": 50,
+      "tokens": 0,
+      "byAccount": {
+        "work": 149
       }
     }
   }
